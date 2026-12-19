@@ -13,7 +13,7 @@ I'm a independent/ freelance software developer, currently focused on building [
 
 ## Want to hire me?
 
-I'm available for hire for contract work. Check out my work on GitHub. My resume is available upon request via LinkedIn. I have 10 years of experience in:
+I'm currently looking for work. Check out my contributions on GitHub. My resume is available upon request via LinkedIn. I have 10 years of experience in:
 
 - Web development with Django, React and Typescript
 - Mobile app development with Flutter and Go (check out [my article on building mobile apps with Go](/p/one-year-of-gomobile))
@@ -23,3 +23,5 @@ My core technologies are:
 - Go
 - Python
 - Flutter
+
+I've recently gotten good at [agentic software development](/p/4x-productivity-40-dollars-of-tokens).
